@@ -17,10 +17,10 @@ spec:
   ingressClassName: traefik
   tls:
     - hosts:
-        - gemline.example.com # ← edit me
+        - gemline.example.org
       secretName: gemline-tls
   rules:
-    - host: gemline.example.com # ← edit me
+    - host: gemline.example.org
       http:
         paths:
           - path: /api

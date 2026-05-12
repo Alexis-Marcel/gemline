@@ -9,7 +9,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    email: you@example.com # ← edit me
+    email: admin@example.org
     privateKeySecretRef:
       name: letsencrypt-prod-account-key
     solvers:

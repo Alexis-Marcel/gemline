@@ -25,7 +25,7 @@ resources:
 images:
 - name: ghcr.io/alexis-marcel/gemline-server
   newName: ghcr.io/alexis-marcel/gemline-server
-  newTag: 147fb318344b0d088c4b64bb6ad22a85593a4ec4
+  newTag: 7d022c1f162145eb5880eb4f8b5818c644db89b4
 - name: ghcr.io/alexis-marcel/gemline-web
   newName: ghcr.io/alexis-marcel/gemline-web
-  newTag: 147fb318344b0d088c4b64bb6ad22a85593a4ec4
+  newTag: 7d022c1f162145eb5880eb4f8b5818c644db89b4

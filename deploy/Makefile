@@ -24,7 +24,7 @@ help:
 deploy: tf-apply ansible
 	@echo ""
 	@echo "==> Bootstrap complete!"
-	@echo "    App:     https://gemline.example.org"
+	@echo "    App:     https://$$(cd $(TERRAFORM_DIR) && terraform output -raw app_fqdn 2>/dev/null || echo '<your hostname>')"
 	@echo "    ArgoCD:  kubectl -n argocd port-forward svc/argocd-server 8443:443"
 	@echo "    Grafana: kubectl -n monitoring port-forward svc/kube-prometheus-stack-grafana 3000:80"
 

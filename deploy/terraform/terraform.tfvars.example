@@ -14,9 +14,9 @@ k3s_token = ""
 # Cloudflare → My Profile → API Tokens → Create Token (Edit zone DNS).
 cloudflare_api_token = ""
 
-# Domain pieces — defaults produce "gemline.example.org". The zone must
-# already be served by Cloudflare's nameservers.
-# dns_zone      = "example.org"
+# Domain pieces: the app is served at dns_subdomain.dns_zone. The zone
+# must already be served by Cloudflare's nameservers.
+dns_zone = "example.org"
 # dns_subdomain = "gemline"
 
 # Number of worker nodes. 0 = single-node cluster (CP only).

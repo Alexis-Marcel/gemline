@@ -99,8 +99,9 @@ cents/month total. Prices are approximate — check Hetzner's current
 5. **Local tools**: `terraform`, `ansible`, `kubectl`, `make`, `jq`,
    `aws` CLI, plus an SSH key.
 
-> If you fork the repo, search-and-replace the hard-coded identifiers:
-> hostname `gemline.example.org`, email `admin@example.org`, repo
+> If you fork the repo, set your hostname in `deploy/k8s/ingress.yaml` (the
+> placeholder is `gemline.example.org`) and `dns_zone` (required) and
+> `dns_subdomain` in `terraform.tfvars`, then search-and-replace the hard-coded identifiers: repo
 > `Alexis-Marcel/gemline`, GHCR `alexis-marcel/...`, AWS account
 > `386324384913`, and the OIDC bucket name `gemline-cluster-oidc-386324384913`
 > (referenced in `deploy/terraform/`, `deploy/ansible/group_vars/`,

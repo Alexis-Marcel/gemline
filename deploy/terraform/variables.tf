@@ -98,16 +98,15 @@ variable "cloudflare_api_token" {
 }
 
 variable "dns_zone" {
-  description = "Apex Cloudflare zone (e.g. \"werilo.fr\"). Must already exist in your Cloudflare account."
+  description = "Apex Cloudflare zone (e.g. \"example.org\"). Must already exist in your Cloudflare account."
   type        = string
-  default     = "werilo.fr"
 }
 
 variable "dns_subdomain" {
   description = <<-EOT
     Subdomain under var.dns_zone for the app — kept in sync with the
     Host: header in deploy/k8s/ingress.yaml. Default "gemline" produces
-    "gemline.werilo.fr".
+    "gemline.<dns_zone>".
   EOT
   type        = string
   default     = "gemline"

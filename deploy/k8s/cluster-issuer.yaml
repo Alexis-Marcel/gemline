@@ -1,5 +1,6 @@
-# cert-manager ClusterIssuer for Let's Encrypt production. The email is
-# the LE expiry-notice contact — not a secret.
+# cert-manager ClusterIssuer for Let's Encrypt production. No contact
+# email: Let's Encrypt no longer sends expiry notices, and cert-manager
+# renews on its own.
 
 apiVersion: cert-manager.io/v1
 kind: ClusterIssuer
@@ -8,7 +9,6 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    email: alexismarcel55@gmail.com
     privateKeySecretRef:
       name: letsencrypt-prod-account-key
     solvers:

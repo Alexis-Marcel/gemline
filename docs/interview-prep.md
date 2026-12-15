@@ -10,7 +10,7 @@
 
 ### 30 secondes
 
-« Gemline est un jeu de plateau multijoueur temps réel — 2 à 6 joueurs sur une grille hexagonale — que j'ai construit seul de bout en bout et qui tourne en production sur `gemline.werilo.fr`. Backend Go en event sourcing : l'historique des coups est la source de vérité, l'état est reconstruit par rejeu déterministe. Le backend tourne en plusieurs replicas sur un cluster Kubernetes k3s auto-hébergé chez Hetzner, provisionné par Terraform et Ansible, déployé en GitOps avec ArgoCD, avec une stack d'observabilité complète. »
+« Gemline est un jeu de plateau multijoueur temps réel — 2 à 6 joueurs sur une grille hexagonale — que j'ai construit seul de bout en bout et qui tourne en production. Backend Go en event sourcing : l'historique des coups est la source de vérité, l'état est reconstruit par rejeu déterministe. Le backend tourne en plusieurs replicas sur un cluster Kubernetes k3s auto-hébergé chez Hetzner, provisionné par Terraform et Ansible, déployé en GitOps avec ArgoCD, avec une stack d'observabilité complète. »
 
 ### 2 minutes (ajouter selon la version du CV)
 

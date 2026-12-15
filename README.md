@@ -2,8 +2,6 @@
 
 Real-time multiplayer board game on a hexagonal grid — 2 to 6 players, win by aligning stones or capturing opponent pairs.
 
-**▶ Play it live: [gemline.werilo.fr](https://gemline.werilo.fr)** — anonymous play works, no account needed.
-
 ![Gemline game view](docs/media/game.png)
 
 Built end to end as a solo project: a pure Go rules engine, an event-sourced backend that scales horizontally with single-writer game ownership, a React frontend, and a GitOps-managed Kubernetes deployment provisioned from scratch. The distributed-systems work is deliberate: the platform applies the patterns you'd reach for at much larger scale (leases with fencing, routed pub/sub, leader election), each introduced to fix a concrete correctness bug or scaling wall — see the [architecture](#architecture) section.
